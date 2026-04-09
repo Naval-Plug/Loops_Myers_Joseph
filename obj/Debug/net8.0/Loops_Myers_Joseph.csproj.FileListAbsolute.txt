@@ -1,0 +1,14 @@
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.AssemblyInfoInputs.cache
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.AssemblyInfo.cs
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.csproj.CoreCompileInputs.cache
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\bin\Debug\net8.0\Loops_Myers_Joseph.exe
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\bin\Debug\net8.0\Loops_Myers_Joseph.deps.json
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\bin\Debug\net8.0\Loops_Myers_Joseph.runtimeconfig.json
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\bin\Debug\net8.0\Loops_Myers_Joseph.dll
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\bin\Debug\net8.0\Loops_Myers_Joseph.pdb
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.dll
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\refint\Loops_Myers_Joseph.dll
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.pdb
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\Loops_Myers_Joseph.genruntimeconfig.cache
+C:\Users\JOSEPHMYERS\source\repos\Loops_Myers_Joseph\obj\Debug\net8.0\ref\Loops_Myers_Joseph.dll
